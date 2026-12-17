@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none">
+  <defs>
+    <linearGradient id="p1bg" x1="0" y1="0" x2="800" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A0F1E"/>
+      <stop offset="55%" stop-color="#111936"/>
+      <stop offset="100%" stop-color="#15132B"/>
+    </linearGradient>
+    <radialGradient id="p1glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(560 150) rotate(130) scale(340 260)">
+      <stop stop-color="#3B82F6" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="p1glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(230 350) rotate(30) scale(280 220)">
+      <stop stop-color="#8B5CF6" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid1" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="480" fill="url(#p1bg)"/>
+  <rect width="800" height="480" fill="url(#grid1)"/>
+  <rect width="800" height="480" fill="url(#p1glow)"/>
+  <rect width="800" height="480" fill="url(#p1glow2)"/>
+  <rect x="120" y="88" width="560" height="304" rx="18" fill="#0F172A" fill-opacity="0.72" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1.5"/>
+  <circle cx="152" cy="118" r="5" fill="#475569"/>
+  <circle cx="170" cy="118" r="5" fill="#475569"/>
+  <circle cx="188" cy="118" r="5" fill="#475569"/>
+  <line x1="120" y1="142" x2="680" y2="142" stroke="#94A3B8" stroke-opacity="0.14"/>
+  <rect x="156" y="176" width="210" height="14" rx="7" fill="#38BDF8" fill-opacity="0.35"/>
+  <rect x="156" y="206" width="320" height="10" rx="5" fill="#94A3B8" fill-opacity="0.24"/>
+  <rect x="156" y="228" width="268" height="10" rx="5" fill="#94A3B8" fill-opacity="0.18"/>
+  <rect x="156" y="274" width="144" height="76" rx="12" fill="#1E293B" fill-opacity="0.85" stroke="#6366F1" stroke-opacity="0.35"/>
+  <rect x="320" y="274" width="144" height="76" rx="12" fill="#1E293B" fill-opacity="0.85" stroke="#38BDF8" stroke-opacity="0.25"/>
+  <rect x="484" y="274" width="160" height="76" rx="12" fill="#1E293B" fill-opacity="0.85" stroke="#A855F7" stroke-opacity="0.3"/>
+  <text x="400" y="432" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="3">PROJECT SLOT 01 // REPLACE THUMBNAIL</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none">
+  <defs>
+    <linearGradient id="p3bg" x1="0" y1="0" x2="800" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0F1C"/>
+      <stop offset="100%" stop-color="#171530"/>
+    </linearGradient>
+    <radialGradient id="p3glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 180) rotate(25) scale(360 220)">
+      <stop stop-color="#06B6D4" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wave" x1="120" y1="260" x2="680" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#p3bg)"/>
+  <rect width="800" height="480" fill="url(#p3glow)"/>
+  <rect x="132" y="96" width="536" height="264" rx="18" fill="#0F172A" fill-opacity="0.72" stroke="#8B5CF6" stroke-opacity="0.24" stroke-width="1.5"/>
+  <path d="M168 292 C230 220, 290 315, 360 235 C425 160, 485 275, 550 198 C590 155, 622 178, 636 164" stroke="url(#wave)" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M168 314 C235 268, 300 326, 368 270 C440 212, 502 298, 636 226" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 6"/>
+  <rect x="168" y="132" width="136" height="12" rx="6" fill="#E2E8F0" fill-opacity="0.28"/>
+  <rect x="168" y="154" width="88" height="8" rx="4" fill="#38BDF8" fill-opacity="0.35"/>
+  <text x="400" y="432" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="3">PROJECT SLOT 03 // REPLACE THUMBNAIL</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none">
+  <defs>
+    <linearGradient id="p2bg" x1="0" y1="0" x2="800" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090D1A"/>
+      <stop offset="50%" stop-color="#12162E"/>
+      <stop offset="100%" stop-color="#0D192B"/>
+    </linearGradient>
+    <radialGradient id="p2glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(400 220) rotate(90) scale(220 340)">
+      <stop stop-color="#6366F1" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots2" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#94A3B8" fill-opacity="0.16"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="480" fill="url(#p2bg)"/>
+  <rect width="800" height="480" fill="url(#dots2)"/>
+  <rect width="800" height="480" fill="url(#p2glow)"/>
+  <circle cx="400" cy="224" r="118" stroke="#6366F1" stroke-opacity="0.32" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <circle cx="400" cy="224" r="82" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.5"/>
+  <circle cx="400" cy="224" r="36" fill="#0F172A" stroke="#A855F7" stroke-opacity="0.6" stroke-width="2"/>
+  <circle cx="282" cy="224" r="9" fill="#38BDF8"/>
+  <circle cx="518" cy="224" r="9" fill="#A855F7"/>
+  <circle cx="400" cy="106" r="9" fill="#6366F1"/>
+  <circle cx="400" cy="342" r="9" fill="#38BDF8"/>
+  <path d="M370 224H430M400 194V254" stroke="#E2E8F0" stroke-opacity="0.5" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="400" y="432" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="3">PROJECT SLOT 02 // REPLACE THUMBNAIL</text>
+</svg>

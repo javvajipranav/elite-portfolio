@@ -1,0 +1,166 @@
+/* ==========================================================================
+   RESPONSIVE BREAKPOINTS
+   Large Desktops -> Laptops -> Tablets -> Smartphones (Android / iPhone)
+   ========================================================================== */
+
+/* Laptops & Small Desktops (<= 1100px) */
+@media (max-width: 1100px) {
+  .hero-container {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    gap: 36px;
+  }
+
+  .skills-grid,
+  .projects-grid,
+  .milestones-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Tablets & Compact Viewports (<= 920px) */
+@media (max-width: 920px) {
+  .primary-nav,
+  .header-resume-btn {
+    display: none;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+  }
+
+  .hero-section {
+    min-height: auto;
+    padding-block: 44px 82px;
+  }
+
+  .hero-container {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+
+  .hero-visual {
+    order: -1;
+  }
+
+  .portrait-frame {
+    max-width: 310px;
+  }
+
+  .about-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section {
+    padding-block: 80px;
+  }
+}
+
+/* Smartphones (<= 640px) */
+@media (max-width: 640px) {
+  :root {
+    --header-height: 68px;
+  }
+
+  .container {
+    padding-inline: 18px;
+  }
+
+  .section {
+    padding-block: 64px;
+  }
+
+  .section-header {
+    margin-bottom: 36px;
+  }
+
+  .brand-text {
+    font-size: 0.86rem;
+  }
+
+  .hero-title {
+    font-size: clamp(2.15rem, 10vw, 2.8rem);
+  }
+
+  .hero-cta-group {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-cta-group .btn {
+    width: 100%;
+  }
+
+  .portrait-frame {
+    max-width: 268px;
+  }
+
+  .portrait-meta-card {
+    margin-inline: 10px;
+    padding: 12px 14px;
+  }
+
+  .scroll-indicator {
+    display: none;
+  }
+
+  .skills-grid,
+  .projects-grid,
+  .milestones-grid,
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .timeline {
+    padding-left: 32px;
+  }
+
+  .timeline-track {
+    left: 10px;
+  }
+
+  .timeline-node {
+    left: -31px;
+    width: 18px;
+    height: 18px;
+  }
+
+  .timeline-card,
+  .about-visual-card,
+  .about-content,
+  .contact-info,
+  .contact-form-panel,
+  .skill-card,
+  .milestone-card {
+    padding: 22px 20px;
+  }
+
+  .project-body {
+    padding: 20px;
+  }
+
+  .filter-bar {
+    gap: 8px;
+  }
+
+  .filter-tab {
+    font-size: 0.82rem;
+    padding: 8px 14px;
+  }
+
+  .channel-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .copy-btn {
+    align-self: flex-end;
+  }
+
+  .back-to-top {
+    right: 16px;
+    bottom: 16px;
+    width: 44px;
+    height: 44px;
+  }
+}
